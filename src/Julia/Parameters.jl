@@ -30,8 +30,8 @@
    Path_Root_Data          = raw"D:/JOE/MAIN/MODELS/WFLOW/DATA/CATCHMENTS/"
    Path_Root               = joinpath(Path_Root_Data, "$🎏_CatchmentName")
 
-   Path_Root_NetCDF        = joinpath(raw"D:\JOE\MAIN\MODELS\WFLOW\Wflow.jl\Wflow\Data\input", "$🎏_CatchmentName")
-   Path_Root_NetCDF_Output = joinpath(raw"D:\JOE\MAIN\MODELS\WFLOW\Wflow.jl\Wflow\Data\output", "$🎏_CatchmentName")
+   Path_Root_NetCDF        = joinpath(raw"D:\JOE\MAIN\MODELS\WFLOW\WflowData\Data\input", "$🎏_CatchmentName")
+   Path_Root_NetCDF_Output = joinpath(raw"D:\JOE\MAIN\MODELS\WFLOW\WflowData\Data\output", "$🎏_CatchmentName")
    Path_Root_LookupTable = raw"DATA\Lookuptable"
 
    Path_Forcing₀ = "InputTimeSeries\\TimeSeries_Process"
@@ -48,7 +48,7 @@
    Path_Sentinel          = "Sentinel"
    Path_Sentinel_WflowLai = "BiophysicalWflow"
 
-
+0
 # ======= INPUT =======
 # === Input  Forcing ===
    Filename_Input_Forcing = "Forcing_" * Forcing_ΔT * "_" * "$🎏_CatchmentName" * ".csv"
@@ -126,11 +126,15 @@
 
 # ==== OUTPUT NETCDF Wflow model =====
    Filename_WflowOutput = "Output_Timoleague.nc"
-   Path_Root_Wflow_Output = raw"D:\JOE\MAIN\MODELS\WFLOW\Wflow.jl\Wflow\Data\output"
-   Path_Wflow_NetCDF_Output = joinpath(Path_Root_Wflow_Output, "$🎏_CatchmentName", "Output_" * "$🎏_CatchmentName" * ".nc")
+   Path_Root_Wflow_Output = raw"D:/JOE/MAIN/MODELS/WFLOW/WflowData/Data/output"
+   Path_Wflow_NetCDF_Output = joinpath(Path_Root_Wflow_Output, 🎏_CatchmentName, "Output_" * "$🎏_CatchmentName" * ".nc")
 
    Path_WflowModelOutput = "WflowModelOutput"
    Filename_WflowCatchementAverage_Csv = "CatchementAverage_" * "$🎏_CatchmentName" * ".csv"
+
+# ==== OUTPUT Wflow PROCESSED =====
+   Path_WflowModelProcessed₀ =raw"D:/JOE/MAIN/MODELS/WFLOW/WflowData/Processed"
+   Path_WflowModelProcessed = joinpath(Path_WflowModelProcessed₀, 🎏_CatchmentName)
 
 #  ======= PARAMETERS =======
 # Coordinate reference system

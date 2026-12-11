@@ -240,9 +240,7 @@
 		close(NetCDF)
 		return NetCDF, Path_NetCDF_Full
 		end  # function: TIFF_2_NETCDF
-	# ------------------------------------------------------------------
-
-ng the size of the time series
+	# ------------------------------------------------------------------ng the size of the time series
             Precip     = Precip[True[:]]
             Pet        = Pet[True[:]]
             Temp       = Temp[True[:]]

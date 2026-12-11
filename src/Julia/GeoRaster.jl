@@ -1,7 +1,6 @@
 
 module geoRaster
 	using Revise, Rasters, GeoDataFrames, GeoFormatTypes, DimensionalData, Geomorphometry, CSV
-	# using GeoFormatTypes, GeoTIFF, ArchGDAL, GeoDataFrames, DataFrames, Shapefile, CSV
 	using NCDatasets
 
 
